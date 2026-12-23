@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LangRX.Avalonia/LangRX.Avalonia.csproj" />
+  <Project Path="LangRXDemo/LangRXDemo.csproj" />
+  <Project Path="LangRX.Avalonia.Tests/LangRX.Avalonia.Tests.csproj" />
+</Solution>
+
